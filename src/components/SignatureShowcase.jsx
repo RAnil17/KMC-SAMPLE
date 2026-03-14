@@ -32,6 +32,7 @@ const ProductCard = ({ product, onQuickView }) => {
         <motion.img 
           src={product.image} 
           alt={product.name}
+          loading="lazy"
           whileHover={{ scale: 1.05 }} 
           transition={{ duration: 1 }}
           style={{ width: '100%', height: '100%', objectFit: 'cover' }} 

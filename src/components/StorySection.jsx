@@ -17,6 +17,7 @@ const StorySection = () => (
           <img 
             src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=800&q=90" 
             alt="Heritage Craft" 
+            loading="lazy"
             style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '2px', boxShadow: 'var(--shadow-card)' }} 
           />
         </div>
@@ -24,6 +25,7 @@ const StorySection = () => (
           <img 
             src="https://images.unsplash.com/photo-1573408301145-b98c50d757d5?auto=format&fit=crop&w=800&q=90" 
             alt="Legacy Piece" 
+            loading="lazy"
             style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '2px', opacity: 0.9 }} 
           />
         </div>

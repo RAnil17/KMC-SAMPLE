@@ -27,7 +27,14 @@ const FeaturedCollections = () => (
             whileHover="hover"
             style={{ position: 'relative', gridColumn: `span ${item.span}`, overflow: 'hidden', cursor: 'pointer', borderRadius: '4px' }}>
             <motion.div variants={{ hover: { scale: 1.06 } }} transition={{ duration: 0.8, ease: 'easeOut' }}
-              style={{ width: '100%', height: '100%', backgroundImage: `url(${item.image})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+              style={{ width: '100%', height: '100%' }}>
+              <img 
+                src={item.image} 
+                alt={item.title}
+                loading="lazy"
+                style={{ width: '100%', height: '100%', objectFit: 'cover' }} 
+              />
+            </motion.div>
             {/* Gradient overlay */}
             <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, transparent 100%)' }} />
             <div style={{ position: 'absolute', bottom: '2.5rem', left: '2.5rem', right: '2.5rem' }}>

@@ -45,6 +45,7 @@ const JewelryGallery = () => {
               <motion.img 
                 src={img.src} 
                 alt={img.title}
+                loading="lazy"
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 1.2 }}
                 style={{

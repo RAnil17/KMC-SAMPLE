@@ -19,7 +19,7 @@ const HeroSection = () => {
         transition={{ duration: 10, ease: 'linear' }}
         style={{
           position: 'absolute', inset: 0,
-          backgroundImage: 'linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.6) 100%), url("/images/2.jpg")',
+          backgroundImage: 'linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.6) 100%), url("/images/1.avif")',
           backgroundSize: 'cover', backgroundPosition: 'center',
           zIndex: 1
         }} 
